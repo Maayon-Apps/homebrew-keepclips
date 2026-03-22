@@ -1,6 +1,6 @@
 cask "keepclips" do
-  version "2.1"
-  sha256 "5120d134e618ab2d82ac0388ae3fe5015fce77bea19de33e1f1e9f0e3d88b470"
+  version "3.0"
+  sha256 "1167e9f16a7c177cdc1708d493e42b4650c77b1fd46681a84c104e5e24ffb3b9"
 
   url "https://keepclips.app/downloads/KeepClips-#{version}.dmg"
   name "KeepClips"
